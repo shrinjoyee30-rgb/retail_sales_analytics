@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# regenerated in ~20 s by `python -m retailbi all`
+data/warehouse.duckdb*
+data/raw/*.csv
+data/exports/powerbi/*.csv
+data/exports/dashboard.json
+# Power BI
+*.pbix.bak
+.pbi/cache.abf
